@@ -1,0 +1,209 @@
+# 🏦 Bank Management System - Python OOP
+
+## 📌 Description
+
+This project is a simple bank management system developed in Python using Object-Oriented Programming (OOP).
+The application allows users to perform basic banking operations such as deposits, withdrawals, balance inquiries, and displaying customer information.
+
+This is the **first version** of the project and it will continue to be updated with new features, improvements, and better data management.
+
+---
+
+# 🚀 Features
+
+* Deposit money
+* Withdraw money
+* Check account balance
+* Display customer information
+* Exception handling with `try-except`
+* Infinite menu system using `while True`
+* JSON file integration for storing balances
+* Modular programming structure
+
+---
+
+# 🛠️ Technologies Used
+
+* Python 3
+* Object-Oriented Programming (OOP)
+* JSON
+* VS Code
+* Exception Handling (`try-except`)
+* Loops (`while True`)
+* Modules and Classes
+
+---
+
+# 📂 Project Structure
+
+```bash
+proyecto_banco/
+│
+├── main.py
+├── banco.py
+├── clientes.py
+├── depositar.py
+├── retirard.py
+├── saldos.json
+```
+
+---
+
+# 🧠 Concepts Applied
+
+## Object-Oriented Programming
+
+The project uses:
+
+* Classes
+* Objects
+* Constructors (`__init__`)
+* Inheritance
+* Encapsulation
+* Methods
+
+---
+
+# ⚙️ Example Menu
+
+```python
+1. Depositar
+2. Retirar
+3. Saldo
+4. Mostrar información
+5. Salir
+```
+
+---
+
+# 📈 Future Improvements
+
+Planned updates for future versions:
+
+* Graphical user interface (GUI)
+* Database integration
+* User authentication
+* Transaction history
+* Multiple bank accounts
+* Better error validation
+* File encryption and security improvements
+
+---
+
+# 📌 Current Version
+
+Version: **v1.0**
+
+This is the first functional version of the project.
+
+---
+
+# 👨‍💻 Author
+
+Developed by Cristian Alexis Martiñon Ramirez.
+
+---
+
+# 🇪🇸 Sistema de Gestión Bancaria - Python POO
+
+## 📌 Descripción
+
+Este proyecto es un sistema básico de gestión bancaria desarrollado en Python utilizando Programación Orientada a Objetos (POO).
+La aplicación permite realizar operaciones bancarias básicas como depósitos, retiros, consulta de saldo y visualización de información del cliente.
+
+Esta es la **primera versión** del proyecto y seguirá siendo actualizada con nuevas funcionalidades, mejoras y una mejor gestión de datos.
+
+---
+
+# 🚀 Funcionalidades
+
+* Depositar dinero
+* Retirar dinero
+* Consultar saldo
+* Mostrar información del cliente
+* Manejo de errores con `try-except`
+* Sistema de menú infinito con `while True`
+* Integración con archivos JSON para guardar saldos
+* Estructura modular del programa
+
+---
+
+# 🛠️ Tecnologías Utilizadas
+
+* Python 3
+* Programación Orientada a Objetos (POO)
+* JSON
+* VS Code
+* Manejo de excepciones (`try-except`)
+* Ciclos (`while True`)
+* Módulos y clases
+
+---
+
+# 📂 Estructura del Proyecto
+
+```bash
+proyecto_banco/
+│
+├── main.py
+├── banco.py
+├── clientes.py
+├── depositar.py
+├── retirard.py
+├── saldos.json
+```
+
+---
+
+# 🧠 Conceptos Aplicados
+
+## Programación Orientada a Objetos
+
+El proyecto utiliza:
+
+* Clases
+* Objetos
+* Constructores (`__init__`)
+* Herencia
+* Encapsulamiento
+* Métodos
+
+---
+
+# ⚙️ Ejemplo del Menú
+
+```python
+1. Depositar
+2. Retirar
+3. Saldo
+4. Mostrar información
+5. Salir
+```
+
+---
+
+# 📈 Mejoras Futuras
+
+Actualizaciones planeadas para futuras versiones:
+
+* Interfaz gráfica (GUI)
+* Integración con bases de datos
+* Autenticación de usuarios
+* Historial de transacciones
+* Múltiples cuentas bancarias
+* Mejor validación de errores
+* Mejoras de seguridad y cifrado
+
+---
+
+# 📌 Versión Actual
+
+Versión: **v1.0**
+
+Esta es la primera versión funcional del proyecto.
+
+---
+
+# 👨‍💻 Autor
+
+Desarrollado por Cristian Alexis Martiñon Ramirez.
